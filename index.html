@@ -4,103 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Currículo de Deborah Silvério Alves Morales</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;700&display=swap');
-        body {
-            font-family: 'Rajdhani', sans-serif;
-            margin: 0;
-            padding: 20px;
-            background: linear-gradient(135deg, #0f0f0f 0%, #1c1c1c 100%);
-            color: #e0e0e0;
-            min-height: 100vh;
-        }
-        a {
-            color: #d8b4fe;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-        a:hover {
-            color: #e0aaff;
-        }
-        h1, h2, h3 {
-            color: #e0aaff; /* Brighter lilac */
-            font-family: 'Share Tech Mono', monospace;
-            text-shadow: 0 0 12px rgba(190, 120, 255, 0.4);
-        }
-        h1 {
-            border-bottom: 2px solid #9c4edd; /* Deep purple */
-            padding-bottom: 10px;
-        }
-        .container {
-            max-width: 800px;
-            margin: auto;
-            background: rgba(20, 15, 30, 0.85);
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 0 25px rgba(156, 77, 222, 0.4);
-            border: 1px solid #9c4edd;
-            backdrop-filter: blur(8px);
-        }
-        .contact-info {
-            margin-bottom: 20px;
-            padding: 15px;
-            background: rgba(183, 148, 244, 0.15);
-            border-left: 5px solid #e0aaff;
-            transition: all 0.3s ease;
-        }
-        .contact-info:hover {
-            transform: scale(1.01);
-            box-shadow: 0 5px 20px rgba(183, 148, 244, 0.25);
-        }
-        .section {
-            margin-bottom: 20px;
-            transition: all 0.3s ease;
-            padding: 10px;
-            border-radius: 5px;
-        }
-        .section:hover {
-            background: rgba(183, 148, 244, 0.1);
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(183, 148, 244, 0.2);
-        }
-        .section-title {
-            font-weight: bold;
-            margin-bottom: 15px;
-            border-bottom: 1px solid #e0aaff;
-            padding-bottom: 5px;
-            letter-spacing: 1px;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li {
-            margin-bottom: 5px;
-            transition: all 0.2s ease;
-        }
-        li:hover {
-            padding-left: 5px;
-            color: #e0aaff;
-        }
-        .certifications {
-            background: rgba(183, 148, 244, 0.2);
-            padding: 15px;
-            border-left: 5px solid #9d4edd;
-            border-radius: 0 8px 8px 0;
-            transition: all 0.3s ease;
-        }
-        .certifications:hover {
-            background: rgba(183, 148, 244, 0.3);
-            transform: translateX(5px);
-        }
-        .footer {
-            text-align: center;
-            margin-top: 30px;
-            font-size: 0.9em;
-            color: #aaaaaa;
-            font-family: 'Share Tech Mono', monospace;
-        }
-    </style>
+    <meta name="description" content="Currículo de Deborah Silvério: Professora de Desenvolvimento de Sistemas, gestão de projetos educacionais e visitas técnicas ao Insper, Infinity School e Expo CIEE. Habilidades em tech e educação.">
+    <link rel="stylesheet" href="styles.css"> 
 </head>
 <body>
 
@@ -108,9 +13,9 @@
     <h1>Deborah Silvério Alves Morales</h1>
     <div class="contact-info">
         <p><strong>Localização:</strong> São Paulo, São Paulo, Brasil</p>
-        <p><strong>Telefone:</strong> 11980840341</p>
-        <p><strong>E-mail:</strong> <a href="mailto:dsilvrioalvesmorales@gmail.com" style="color: #d8b4fe; text-decoration: none;">dsilvrioalvesmorales@gmail.com</a></p>
-        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/deborahsilveriomorales" style="color: #d8b4fe; text-decoration: none;">linkedin.com/in/deborahsilveriomorales</a></p>
+        <p><strong>Telefone:</strong> (11)98084-0341</p>
+        <p><strong>E-mail:</strong> <a href="mailto:dsilvrioalvesmorales@gmail.com">dsilvrioalvesmorales@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/deborahsilveriomorales">linkedin.com/in/deborahsilveriomorales</a></p>
     </div>
 
     <div class="section">
@@ -126,16 +31,44 @@
                     <li>Ministro aulas no Curso Técnico de Desenvolvimento de Sistemas.</li>
                     <li>Organizo visitas técnicas para alunos e indico para vagas na área.</li>
                     <li>Foco na formação de alunos em tecnologia e inovação.</li>
-                </ul>
-            </li>
-            <li><strong>Works Construção e Serviços</strong> - Agente do Metrô (Março de 2024 - Outubro de 2024)
-                <ul>
-                    <li>Atuação no atendimento ao cliente e suporte operacional.</li>
-                </ul>
-            </li>
-            <li><strong>Grupo Momento</strong> - Operador de Helpdesk (Março de 2023 - Abril de 2023)
-                <ul>
-                    <li>Suporte técnico a usuários, resolução de problemas e melhoria da experiência do cliente.</li>
+                    <li><button class="projetos-btn" onclick="toggleProjetos()">Gestão de Projetos: Visitas Técnicas Organizadas</button></li>
+                    <div id="projetos-container" class="projetos-accordion">
+                        <h4>Visitas Técnicas Gerenciadas (2025) - End-to-End</h4>
+                        <p>Planejo logística, dinâmicas e avaliação para conectar alunos a oportunidades reais em carreiras e tech, promovendo engajamento em ensino técnico.</p>
+                        <div class="accordion-item">
+                            <button class="accordion-header">1º Semestre: Visita ao Insper</button>
+                            <div class="accordion-content">
+                                <p>Levei turmas de duas escolas em dias diferentes para uma palestra sobre cursos, funcionamento da faculdade, bolsas de estudo e suporte a alunos de periferias ou com menos condições financeiras; discutimos carreiras em geral e fizemos tour pelos espaços e laboratórios. Gerenciei timelines e logística no Notion/Excel; documentei feedbacks e registros na Sala do Futuro. Experiência bacana que mostrou o dia a dia acadêmico e inspirou os alunos.</p>
+                                <img src="images/insperdmc.jpeg" alt="Alunos no Insper – Simulação de Entrevistas" class="projeto-img">
+                                <img src="images/insperdmc2.jpeg" alt="Grupo no Insper – Dinâmicas Técnicas" class="projeto-img">
+                                <img src="images/inspergcm2.jpeg" alt="Grupo no Insper – Dinâmicas Técnicas" class="projeto-img">    
+                                <img src="images/inspergcm3.jpeg" alt="Grupo no Insper – Dinâmicas Técnicas" class="projeto-img">    
+                            
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">2º Semestre: Visita à Infinity School</button>
+                            <div class="accordion-content">
+                                <p>Coordenei uma aula prática e divertida de HTML com introdução leve a CSS para turmas iniciantes em programação; exploramos laboratórios incríveis em um ambiente bonito e "Instagramável". </p>
+                                <img src="images/infinity3.jpeg" alt="Atividades na Infinity School – Gestão de Projetos" class="projeto-img">
+                                <img src="images/infinity4.jpeg" alt="Atividades na Infinity School – Gestão de Projetos" class="projeto-img">
+                                <img src="images/infinity.jpeg" alt="Atividades na Infinity School – Gestão de Projetos" class="projeto-img">
+                                <img src="images/infinity2.jpeg" alt="Atividades na Infinity School – Gestão de Projetos" class="projeto-img">
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">2º Semestre: Expo CIEE no Expo Center Norte</button>
+                            <div class="accordion-content">
+                                <p>Levei alunos ao evento Expo CIEE para explorar vagas de emprego, feiras de carreiras e dinâmicas reais com games, palcos e stands focados em ensino médio e técnico; foi ótimo para conscientizar sobre processos seletivos e oportunidades no mercado. Planejei itinerário; documentei interações e leads em Excel e Sala do Futuro. Elevou o interesse dos alunos por estágios e networking profissional.</p>
+                                <img src="images/expociee3.jpeg" alt="Alunos em Stands – Visita Técnica" class="projeto-img">                                                            
+                                <img src="images/expociee4.jpeg" alt="Alunos em Stands – Visita Técnica" class="projeto-img">                                                                                       
+                                <img src="images/expociee.jpeg" alt="Expo CIEE – Networking e Vagas" class="projeto-img">
+                                <img src="images/expociee2.jpeg" alt="Alunos em Stands – Visita Técnica" class="projeto-img">
+                            </div>
+                        </div>
+                        
+                        <p class="habilidades-projetos">Habilidades: Gestão de projetos educacionais, logística de visitas técnicas, Notion, Excel, Canva, Sala do Futuro, engajamento de stakeholders.</p>
+                    </div>
                 </ul>
             </li>
             <li><strong>My Marketing Digital</strong> - Estágio (Janeiro de 2022 - Janeiro de 2023)
@@ -151,8 +84,6 @@
         <ul>
             <li><strong>Universidade Presbiteriana Mackenzie</strong> - Tecnólogo em Ciência de Dados (Agosto de 2024 - Dezembro de 2026)</li>
             <li><strong>Universidade Cruzeiro do Sul</strong> - Tecnólogo, Análise de Desenvolvimento de Sistemas (Fevereiro de 2022 - Junho de 2024)</li>
-            <li><strong>Escola SENAI de Informática</strong> - Criação de Páginas para Internet (HTML5, CSS, JavaScript) (Setembro de 2023 - Dezembro de 2023)</li>
-            <li><strong>Escola SENAI de Informática</strong> - Programação Oracle - Java Foundations (Julho de 2023 - Agosto de 2023)</li>
             <li><strong>ETEC Prof. Aprígio Gonzaga</strong> - Ensino Técnico, Desenvolvimento de Sistemas (Julho de 2020 - Dezembro de 2021)</li>
         </ul>
     </div>
@@ -164,7 +95,10 @@
             <li>Suporte Técnico</li>
             <li>Atendimento ao Cliente</li>
             <li>Melhoria de Processos</li>
-            <li>Programação (HTML5, CSS, JavaScript, Java)</li>
+            <li>Programação (HTML5, CSS, JavaScript, Java, Python)</li>
+            <li>Gestão de Projetos Educacionais</li>
+            <li>Metodologias Ativas e Gamificação</li>
+            <li>Ferramentas: Notion, Canva, Excel, Sala do Futuro (LMS), Google Drive</li>
         </ul>
     </div>
 
@@ -172,9 +106,9 @@
         <h2 class="section-title">Idiomas</h2>
         <ul>
             <li>Português (Nativo)</li>
-            <li>Inglês (Limited Working)</li>
-            <li>Espanhol (Elementary)</li>
-            <li>Libras (Elementary)</li>
+            <li>Inglês (Intermediário)</li>
+            <li>Espanhol (Básico)</li>
+            <li>Libras (Básico)</li>
         </ul>
     </div>
 
@@ -187,9 +121,10 @@
     </div>
 
     <div class="footer">
-        <p>Este currículo foi criado para destacar minhas habilidades e experiências. Estou aberta a novas oportunidades!</p>
+        <p>Especialista em educação técnica e ciência de dados, dedicada a conectar alunos ao mundo da inovação tecnológica. Aberta a parcerias e oportunidades em projetos educacionais e de tecnologia.</p>
     </div>
 </div>
+    <script src="script.js"></script>
 
 </body>
 </html>
