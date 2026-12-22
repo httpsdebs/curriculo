@@ -9,7 +9,11 @@
 </head>
 <body>
 
-<div class="container">
+<main class="container">
+    <nav><a href="https://httpsdebs.github.io/Portfolio/">← Portfólio</a>
+        <button id="theme" type="button" aria-pressed="true">Tema escuro</button>
+        <button onclick="window.print()">Imprimir / PDF</button>
+    </nav>
     <h1>Deborah Silvério Alves Morales</h1>
     <div class="contact-info">
         <p><strong>Localização:</strong> São Paulo, São Paulo, Brasil</p>
@@ -30,7 +34,7 @@
                     <li>Ministro aulas no Curso Técnico de Desenvolvimento de Sistemas.</li>
                     <li>Organizo visitas técnicas para alunos e indico para vagas na área.</li>
                     <li>Foco na formação de alunos em tecnologia e inovação.</li>
-                    <li><button class="projetos-btn" onclick="toggleProjetos()">Gestão de Projetos: Visitas Técnicas Organizadas</button></li>
+                    <li><button class="projetos-btn" aria-controls="projetos-container">Gestão de Projetos: Visitas Técnicas Organizadas</button></li>
                     <div id="projetos-container" class="projetos-accordion">
                         <h4>Visitas Técnicas Gerenciadas (2025) - End-to-End</h4>
                         <p>Planejo logística, dinâmicas e avaliação para conectar alunos a oportunidades reais em carreiras e tech, promovendo engajamento em ensino técnico.</p>
@@ -122,7 +126,7 @@
     <div class="footer">
         <p>Especialista em educação técnica e ciência de dados, dedicada a conectar alunos ao mundo da inovação tecnológica. Aberta a parcerias e oportunidades em projetos educacionais e de tecnologia.</p>
     </div>
-</div>
+</main>
     <script src="script.js"></script>
 
 </body>
