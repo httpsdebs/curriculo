@@ -1,11 +1,11 @@
-# Currículo de Deborah Morales
+![Deborah Morales — Currículo   /   Docência e dados](./assets/cover.svg)
 
-[Ver currículo](https://httpsdebs.github.io/curriculo/)
+# Deborah Morales
 
-## Interação
+Reuni minha formação em Ciência de Dados no Mackenzie, as aulas de Desenvolvimento de Sistemas e as visitas técnicas. Ao rolar, a barra de ações se recolhe. Use a impressão para salvar o currículo em PDF A4.
 
-Role a página para revelar as seções e recolher a barra de ações. Role para cima ou use o teclado para expandi-la. Abra as visitas técnicas para ver os projetos. A impressão em A4 omite os controles e as fotos.
+**[Abrir no GitHub Pages](https://httpsdebs.github.io/curriculo/)**
 
-## Execução local
+HTML, CSS e JavaScript.
 
-Na raiz do projeto, execute `python3 -m http.server 8000` e abra [localhost:8000](http://localhost:8000/).
+Para testar, rode `python3 -m http.server 8000` na raiz e abra [localhost:8000](http://localhost:8000/).
