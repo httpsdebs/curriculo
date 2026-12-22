@@ -41,3 +41,28 @@ img {width:100%; height:auto; border-radius:8px}
   .section {border:0; padding:0; margin:12pt 0}
   li,p {margin:3pt 0; orphans:3; widows:3}
 }
+
+@media screen {
+  nav {
+    position:sticky; top:8px; z-index:2; padding:6px 10px;
+    border:1px solid var(--line); border-radius:16px; background:var(--paper);
+    box-shadow:0 6px 22px #07122e22; gap:6px; justify-content:center;
+    transform-origin:top center;
+  }
+  nav button {font-size:.78rem;padding:6px;min-height:44px}
+  nav a {font-size:.78rem}
+  .section {scroll-margin-top:100px}
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  nav.folded:not(:focus-within):not(:hover) {
+    transform:perspective(430px) rotateX(24deg) scale(.84,.74);opacity:.93;
+    clip-path:polygon(0 0,100% 0,96% 100%,4% 100%);
+  }
+  nav {transition:transform .42s cubic-bezier(.2,.85,.22,1),opacity .32s,clip-path .4s;
+    clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+  .enter-section {animation:section-open .58s ease-out}
+  @keyframes section-open {
+    from {clip-path:polygon(0 0,100% 0,100% 0,0 8%);translate:0 16px}
+    to {clip-path:polygon(0 0,100% 0,100% 100%,0 100%);translate:0}
+  }
+}

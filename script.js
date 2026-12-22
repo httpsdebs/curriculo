@@ -13,3 +13,21 @@ document.querySelectorAll('.accordion-header, .projetos-btn').forEach(button => 
         button.setAttribute('aria-expanded', String(!panel.hidden));
     });
 });
+
+const revealSections = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+        if (!isIntersecting) continue;
+        target.classList.add('enter-section');
+        revealSections.unobserve(target);
+    }
+});
+document.querySelectorAll('.section, #projetos-container, .accordion-content')
+    .forEach(section => revealSections.observe(section));
+
+const actions = document.querySelector('nav');
+let previous = 0;
+window.addEventListener('scroll', () => {
+    if (Math.abs(scrollY - previous) < 12 && scrollY > 80) return;
+    actions.classList.toggle('folded', scrollY > 80 && scrollY > previous);
+    previous = scrollY;
+}, {passive:true});
